@@ -14,7 +14,7 @@ Welcome to the QueueUp wiki!
 | Ananmaya Mongia| Ananmaya09   | ananmaya |
 
 ## Project Part 2 Deliverables (Updated for Part 3)
-- [User Stories](#)
+- [User Stories](https://github.com/orgs/CMPUT301F24jobber/projects/3)
 - [CRC Cards](https://github.com/CMPUT301F24jobber/QueueUp/wiki/CRC-Cards)
 - [User Interface Mockups and Storyboard](https://github.com/CMPUT301F24jobber/QueueUp/wiki/User-Interface-Mockup-and-Storyboard)
 - [Backlog Legend](https://github.com/CMPUT301F24jobber/QueueUp/wiki/Backlog-Legend)
