@@ -13,11 +13,11 @@ Welcome to the QueueUp wiki!
 | Sania Mandary  | Sania Mandary| kawthur  |
 | Ananmaya Mongia| Ananmaya09   | ananmaya |
 
-## Project Part 2 Deliverables (Updated for Part 4)
+## Project Part 2 Deliverables (Updated for Part 3)
 - [User Stories](#)
 - [CRC Cards](#)
 - [User Interface Mockups and Storyboard](#)
 - [Backlog Legend](#)
 
-## Project Part 2 Deliverables (Updated for Part 4)
+## Project Part 2 Deliverables (Updated for Part 2)
 - [UML Diagram](#)
