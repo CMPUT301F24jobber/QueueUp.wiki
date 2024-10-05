@@ -7,4 +7,4 @@
 - Risk Level: The potential for the issue to create blockers or cause disruption to other features or parts of the project if not handled in a timely manner.
 
 ## Milestones
-- Project Part 2 --Preparation
+- Project Part 2 -- Preparation
