@@ -1,0 +1,23 @@
+Welcome to the QueueUp wiki!
+
+# Welcome to the QueueUp wiki!
+
+## Team Members
+
+| Name           | Github       | CCID     |
+|----------------|--------------|----------|
+| Richard Wu     | imrichardwu  | richard9 |
+| Azim Mukith    | azimukith    | imukith  |
+| Kevin Huai     | KevinH15291  | khuai    |
+| Byungkook Jung | Byungkookjung| byungkoo |
+| Sania Mandary  | Sania Mandary| kawthur  |
+| Ananmaya Mongia| Ananmaya09   | ananmaya |
+
+## Project Part 2 Deliverables (Updated for Part 4)
+- [User Stories](#)
+- [CRC Cards](#)
+- [User Interface Mockups and Storyboard](#)
+- [Backlog Legend](#)
+
+## Project Part 2 Deliverables (Updated for Part 4)
+- [UML Diagram](#)
