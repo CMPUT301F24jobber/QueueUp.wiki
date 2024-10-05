@@ -20,4 +20,4 @@ Welcome to the QueueUp wiki!
 - [Backlog Legend](#)
 
 ## Project Part 2 Deliverables (Updated for Part 2)
-- [UML Diagram](#)
+- [UML Diagram](https://github.com/CMPUT301F24jobber/QueueUp/wiki/UML-Diagram)
