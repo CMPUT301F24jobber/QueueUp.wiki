@@ -16,7 +16,7 @@ Welcome to the QueueUp wiki!
 ## Project Part 2 Deliverables (Updated for Part 3)
 - [User Stories](#)
 - [CRC Cards](https://github.com/CMPUT301F24jobber/QueueUp/wiki/CRC-Cards)
-- [User Interface Mockups and Storyboard](#)
+- [User Interface Mockups and Storyboard](https://github.com/CMPUT301F24jobber/QueueUp/wiki/User-Interface-Mockup-and-Storyboard)
 - [Backlog Legend](#)
 
 ## Project Part 2 Deliverables (Updated for Part 2)
