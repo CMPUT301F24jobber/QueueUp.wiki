@@ -7,7 +7,7 @@ Test resp | Test collab
 
 ***
 
-# Main UI
+## Main UI
 ### StartUpActivity
 Responsibilities | Collaborators
 -- | -- |
