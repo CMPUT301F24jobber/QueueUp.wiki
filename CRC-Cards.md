@@ -20,7 +20,7 @@ Responsibilities | Collaborators
 Display Homepage |
 Shows pages that create, join, view events | Administrator, Entrant, Organizer 
 Shows edit profile page |
-Shows notification page |
+Shows notification page | Notifications
 
 ***
 
