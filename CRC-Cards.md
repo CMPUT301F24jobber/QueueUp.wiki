@@ -12,7 +12,7 @@ Responsibilities | Collaborators
 Startup page of app |
 Determines whether current device has a user |
 Directs to profile creation (if user does not exist) |
-Directs to Homepage (if user exists) |
+Directs to Homepage (if user exists) | MainActivity 
 
 ### MainActivity
 Responsibilities | Collaborators
