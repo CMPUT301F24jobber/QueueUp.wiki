@@ -80,12 +80,12 @@ Allows user to edit name |
 Responsibilities | Collaborators
 -- | -- |
 Displays events |
-Allows user to check event info |
+Allows user to check event info | ViewEventActivity
 
 ### ViewEventActivity
 Responsibilities | Collaborators
 -- | -- |
-Displays event info |
+Displays event info | Event
 Allows user to join waitlist |
 
 ***
