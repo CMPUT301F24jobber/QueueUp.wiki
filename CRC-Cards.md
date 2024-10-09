@@ -9,17 +9,28 @@ Test resp | Test collab
 ### StartUpActivity
 Responsibilities | Collaborators
 -- | -- |
-Startup page of app |
-Determines whether current device has a user |
+Startup page of app | 
+Determines whether current device has a user | AdministratorDB, EntrantDB, OrganizerDB
 Directs to profile creation (if user does not exist) |
 Directs to Homepage (if user exists) | MainActivity 
+Displays sign up button |
+
+### SignUpActivity
+Responsibilities | Collaborators
+-- | -- |
+Allows user to sign up | UserDB
+Allows user to create username |
+Allows user to add name |
+Allows user to add email |
+Allows user to add phone number |
+Allows user to add profile picture | ProfileImageDB
 
 ### MainActivity
 Responsibilities | Collaborators
 -- | -- |
-Display Homepage |
-Shows pages that create, join, view events | Entrant, Organizer, Administrator
-Shows edit profile page |
+Display Homepage | SignUpActivity
+Shows pages that create, join, view events | Entrant, Organizer, Administrator  
+Shows edit profile page | User 
 Shows notification page | Notifications
 
 ***
@@ -29,30 +40,30 @@ Shows notification page | Notifications
 Responsibilities | Collaborators
 -- | -- |
 Allows user to browse profiles |
-Allows user to browse events |
+Allows user to browse events | EventDB
 
 ### AdminEventActivity
 Responsibilities | Collaborators
 -- | -- |
 Display event info |
-Allows user to delete events |
+Allows user to delete events | EventDB
 
 ### AdminUsersActivity
 Responsibilities | Collaborators
 -- | -- |
-Display users of the app |
+Display users of the app | UserDB
 
 ### AdminManageUserActivity
 Responsibilities | Collaborators
 -- | -- |
 Display user information |
-Allows user to delete user |
+Allows user to delete user | UserDB
 
 ### AdminImageActivity
 Responsibilities | Collaborators
 -- | -- |
 Displays images uploaded to the app |
-Allows user to delete image |
+Allows user to delete image | EventImageDB
 
 ***
 
@@ -60,33 +71,80 @@ Allows user to delete image |
 ### UserProfileActivity
 Responsibilities | Collaborators
 -- | -- |
-Display profile picture | User
-Display username |
+Display profile picture | ProfileImageDB
+Display username | User
 Display name |
 Display phone number |
 Display email |
-Allows user to edit profile |
+Displays edit profile button |
 Display notification settings | Notification
 
 ### EditUserActivity
 Responsibilities | Collaborators
 -- | -- |
 Displays edit profile picture | EditUser
-Allows user to edit name |
+Allows user to edit name | UserDB
 
 ***
-## Entrant Section
-### EntrantHomeActivity
+## Attendee/Entrant Section
+### AttendeeHomeActivity
 Responsibilities | Collaborators
 -- | -- |
-Displays events |
-Allows user to check event info | ViewEventActivity
+Displays events | EventDB
+Allows user to check event info |
 
 ### ViewEventActivity
 Responsibilities | Collaborators
 -- | -- |
-Displays event info | Event
+Displays event info |
 Allows user to join waitlist |
+
+### AttendeeWinActivity
+Responsibilities | Collaborators
+-- | -- |
+Gives the option to accept/decline invitation |
+
+### AttendeeLoseActivity
+Responsibilities | Collaborators
+-- | -- |
+Gives the option to redraw in case a winner declines invitation |
+
+### AttendeeScanActivity
+Responsibilities | Collaborators
+-- | -- |
+Displays event info |
+Allows user to scan QR code |
+
+***
+## Organizer Section
+### EditEventActivity
+Responsibilities | Collaborators
+-- | -- |
+Allows user to edit their event | EventDB
+Allows user to delete their event |
+
+### ViewEntrants
+Responsibilities | Collaborators
+-- | -- |
+Allows user to browse entrants | EntrantDB
+Allows user to remove entrants |
+
+### CreateEventActivity
+Responsibilities | Collaborators
+-- | -- |
+Allows user to create event name |
+Allows user to create event info |
+Allows user to create event date |
+Allows user to create event poster |
+Allows user to create event location |
+Allows user to set entrant capacity |
+Generates QR Code | QRcode
+
+### EventDescriptionActivity
+Responsibilities | Collaborators
+-- | -- |
+Displays event info after creation | CreateEventActivity
+Allows user to confirm their event | EventDB
 
 ***
 
@@ -114,7 +172,7 @@ Confirmation for entering event event |
 ### Organizer
 Responsibilities | Collaborators
 -- | -- |
-Create events | User
+Create events | Event, Event DB
 Set requirements | Event
 Image upload (poster) |
 Generate QR Codes |
@@ -126,13 +184,12 @@ Verify geolocation (optional) |
 Responsibilities | Collaborators
 -- | -- |
 Browse events | User
-Remove events | Notification
-Browse profiles | Event
-Remove profiles |
+Remove events | EventDB
+Browse profiles | EntrantDB
+Remove profiles | OganizerDB
 Browse images |
-Remove images |
-Remove facilities that violate app policy |
-Upload images |
+Remove images | ProfileImageDB
+Remove facilities that violate app policy | EventImageDB
 
 ### Entrant
 Responsibilities | Collaborators
@@ -148,7 +205,74 @@ Contains event information | Organizer
 Contains event poster | Notification
 Manages event QR code | 
 
-#
+### QRcode
+Responsibilities | Collaborators
+-- | -- |
+Generates QR Code | QRcodeDB
+
+### EventImage
+Responsibilities | Collaborators
+-- | -- |
+Image relating to Events | Event, EventImageDB
+
+### ProfileImage
+Responsibilities | Collaborators
+-- | -- |
+Image relating to Profile pics | User, ProfileImageDB
+
+***
+
+# Databases
+### EventDB
+Responsibilities | Collaborators
+-- | -- |
+Store Events in FireBase | Event
+Add Events | Organizer 
+Remove Events | Organizer, Administrator 
+
+### EntrantDB
+Responsibilities | Collaborators
+-- | -- |
+Store all Entrants | Entrant
+Add Entrant  | Entrant
+Remove Entrant | Entrant, Administrator 
+
+### QRcodeDB
+Responsibilities | Collaborators
+-- | -- |
+Store all QR codes| QRcode
+Add QR code  | Organizer 
+Remove QR code | Organizer 
+
+### OrganizerDB
+Responsibilities | Collaborators
+-- | -- |
+Store all Organizers | Organizer 
+Add Organizer  | Organizer
+Remove Organizer | Organizer, Administrator 
+
+### AdministratorDB
+Responsibilities | Collaborators
+-- | -- |
+Store all Administrators | Administrator
+Add Administrator  |
+Remove Administrator | 
+
+### EventImageDB
+Responsibilities | Collaborators
+-- | -- |
+Store all Event Images | EventImage
+Add Event Images  | Organizer
+Remove Event Images | Organizer, Administrator
+
+### ProfileImageDB
+Responsibilities | Collaborators
+-- | -- |
+Store all Profile pics | ProfileImage
+Add Profile pics  | User
+Remove Profile pics | User, Administrator
+
+***
 
 # Interfaces
 TBD
