@@ -12,15 +12,15 @@ Responsibilities | Collaborators
 Startup page of app |
 Determines whether current device has a user |
 Directs to profile creation (if user does not exist) |
-Directs to Homepage (if user exists) | MainActivity
+Directs to Homepage (if user exists) |
 
 ### MainActivity
 Responsibilities | Collaborators
 -- | -- |
 Display Homepage |
-Shows pages that create, join, view events | Administrator, Entrant, Organizer 
+Shows pages that create, join, view events |
 Shows edit profile page |
-Shows notification page | Notifications
+Shows notification page |
 
 ***
 
@@ -28,14 +28,14 @@ Shows notification page | Notifications
 ### AdminActivity
 Responsibilities | Collaborators
 -- | -- |
-Display browse profiles |
-Display browse events |
+Allows user to browse profiles |
+Allows user to browse events |
 
 ### AdminEventActivity
 Responsibilities | Collaborators
 -- | -- |
 Display event info |
-Display delete events |
+Allows user to delete events |
 
 ### AdminUsersActivity
 Responsibilities | Collaborators
@@ -46,13 +46,13 @@ Display users of the app |
 Responsibilities | Collaborators
 -- | -- |
 Display user information |
-Display delete user |
+Allows user to delete user |
 
 ### AdminImageActivity
 Responsibilities | Collaborators
 -- | -- |
 Displays images uploaded to the app |
-Displays delete image |
+Allows user to delete image |
 
 ***
 
@@ -65,18 +65,28 @@ Display username |
 Display name |
 Display phone number |
 Display email |
-Display edit profile |
+Allows user to edit profile |
 Display notification settings | Notification
 
 ### EditUserActivity
 Responsibilities | Collaborators
 -- | -- |
 Displays edit profile picture | EditUser
-Displays edit name |
+Allows user to edit name |
 
 ***
 ## Entrant Section
-TBD
+### EntrantHomeActivity
+Responsibilities | Collaborators
+-- | -- |
+Displays events |
+Allows user to check event info |
+
+### ViewEventActivity
+Responsibilities | Collaborators
+-- | -- |
+Displays event info |
+Allows user to join waitlist |
 
 ***
 
