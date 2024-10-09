@@ -18,9 +18,9 @@ Directs to Homepage (if user exists) | MainActivity
 Responsibilities | Collaborators
 -- | -- |
 Display Homepage |
-Shows pages that create, join, view events |
+Shows pages that create, join, view events | Entrant, Organizer, Administrator
 Shows edit profile page |
-Shows notification page |
+Shows notification page | Notifications
 
 ***
 
