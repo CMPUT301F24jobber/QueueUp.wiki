@@ -15,6 +15,13 @@ Directs to profile creation (if user does not exist) |
 Directs to Homepage (if user exists) | MainActivity 
 Displays sign up button |
 
+### PickRoleActivity
+Responsibilities | Collaborators
+-- | -- |
+Allows user to choose Organizer | UserDB
+Allows user to choose Entrant | EntrantDB
+Allows user to choose Administrator | AdministratorDB
+
 ### SignUpActivity
 Responsibilities | Collaborators
 -- | -- |
