@@ -21,12 +21,13 @@ Responsibilities | Collaborators
 Allows user to choose Organizer | UserDB
 Allows user to choose Entrant | EntrantDB
 Allows user to choose Administrator | AdministratorDB
+Once role is picked, redirects to SignUpActivity | SignUpActivity
 
 ### SignUpActivity
 Responsibilities | Collaborators
 -- | -- |
 Allows user to sign up | UserDB
-Allows user to create username |
+Allows user to create username | PickRoleActivity
 Allows user to add name |
 Allows user to add email |
 Allows user to add phone number |
