@@ -247,7 +247,7 @@ Remove QR code | Organizer
 ### OrganizerDB
 Responsibilities | Collaborators
 -- | -- |
-Store all Organizers | Organizer 
+Store all Organizers |
 Add Organizer  | Organizer
 Remove Organizer | Organizer, Administrator 
 
