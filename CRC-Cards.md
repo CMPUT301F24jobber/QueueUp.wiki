@@ -18,9 +18,9 @@ Displays sign up button |
 ### PickRoleActivity
 Responsibilities | Collaborators
 -- | -- |
-Allows user to choose Organizer | UserDB
-Allows user to choose Entrant | EntrantDB
-Allows user to choose Administrator | AdministratorDB
+Allows user to choose Organizer | UserDB, OrganizerDB, EntrantDB, AdministratorDB
+Allows user to choose Entrant |
+Allows user to choose Administrator |
 Once role is picked, redirects to SignUpActivity | SignUpActivity
 
 ### SignUpActivity
