@@ -1,4 +1,3 @@
-![onlyui](https://github.com/user-attachments/assets/6f3a48d9-936f-4bc8-a608-5df01b9f55c8)
-![board](https://github.com/user-attachments/assets/0c2c159d-5aa5-4bb2-b6da-d7be25e4f7db)
-
-![UI and Storyboard](https://github.com/user-attachments/assets/5418a013-27bf-4720-938c-99791349ff67)
+![onlyui](https://github.com/user-attachments/assets/85a50423-8f53-441d-8e77-e054b4e4140b)
+![board](https://github.com/user-attachments/assets/84d11bd5-1691-4cdb-a056-22c0bce8ca81)
+![UI board](https://github.com/user-attachments/assets/d39d01cf-ff5a-4bad-988a-d2d7333d6a75)
