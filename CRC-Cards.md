@@ -83,21 +83,32 @@ Display notification settings | Notification
 ### EditUserActivity
 Responsibilities | Collaborators
 -- | -- |
+If no profile picture, display initials |
 Displays edit profile picture | EditUser
-Allows user to edit name | UserDB
+Allows user to remove profile picture |
+Allows user to update name | UserDB
+Allows user to update phone number |
+Allows user to update email |
 
 ***
 ## Attendee/Entrant Section
 ### AttendeeHomeActivity
 Responsibilities | Collaborators
 -- | -- |
-Displays events | EventDB
-Allows user to check event info |
+Displays joined events | EventDB
+Allows user to check event info | QRcode, QRcodeDB
+Allows user to scan a QR code | ScannedEvent
 
 ### ViewEventActivity
 Responsibilities | Collaborators
 -- | -- |
-Displays event info |
+Displays event user has joined | EventDB, UserDB
+Allows user to leave waitlist |
+
+### ScannedEvent
+Responsibilities | Collaborators
+-- | -- |
+After user scanned QR code, displays event info | QRcode
 Allows user to join waitlist |
 
 ### AttendeeWinActivity
@@ -127,8 +138,12 @@ Allows user to delete their event |
 ### ViewEntrants
 Responsibilities | Collaborators
 -- | -- |
+Allows user to draw entrants from waiting list |
 Allows user to browse entrants | EntrantDB
 Allows user to remove entrants |
+Allows user to draw a replacement entrant from waiting list if someone rejects |
+Displays cancelled entrants |
+Displays entrants that did not sign up |
 
 ### CreateEventActivity
 Responsibilities | Collaborators
@@ -210,6 +225,7 @@ Manages event QR code |
 Responsibilities | Collaborators
 -- | -- |
 Generates QR Code | QRcodeDB
+Directs user to event | ScannedEvent
 
 ### EventImage
 Responsibilities | Collaborators
