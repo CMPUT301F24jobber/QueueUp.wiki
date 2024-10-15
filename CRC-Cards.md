@@ -288,8 +288,3 @@ Responsibilities | Collaborators
 Store all Profile pics | ProfileImage
 Add Profile pics  | User
 Remove Profile pics | User, Administrator
-
-***
-
-# Interfaces
-TBD
