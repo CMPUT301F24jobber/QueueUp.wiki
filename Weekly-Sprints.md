@@ -49,7 +49,7 @@
 | Richard Wu | QR Code backend |  In progress  | Initial part completed
 || Event back end |  In progress  | Created model class, viewModel, controller
 | Azim Mukith | Attendee view profile | Completed | Must implement it to Organizer and Admin
-|| Attendee edit profile | To do |
+|| Attendee edit profile | In progress |
 | Kevin Huai | UI for Admin |  In progress  | make navigation bars
 || UI for Event |  In progress  | 
 | Byungkook Jung | Organizer back end |  In progress  | Organizer can create event and view waiting list
