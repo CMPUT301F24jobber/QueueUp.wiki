@@ -33,15 +33,15 @@
 
 ## Oct 21 - 25
 **Project Part 3 - Start**
-| Name           | Goals        | Status   | Review |
-|----------------|--------------|----------|--------|
-| Richard Wu     | Main Activity | Completed | Everyone must comment out the role depending on what they are working on (in main)
-|| Back end sign up | Completed | User autosigns in via Device ID
-| Azim Mukith    | Attendee view profile | In progress |
-| Kevin Huai     | Event class | In progress |
-| Byungkook Jung | Organizer class | In progress |
-| Sania Mandary  | Organizer class | In progress |
-| Ananmaya Mongia| Attendee view profile | In progress | 
+| Name            | Goals                   | Status       | Review                                         |
+|-----------------|-------------------------|--------------|------------------------------------------------|
+| Richard Wu      | Main Activity           | Completed    | Everyone must comment out the role depending on what they are working on (in main) |
+|                 | Back end sign up        | Completed    | User autosigns in via Device ID               |
+| Azim Mukith     | Attendee view profile    | In progress  |                                                |
+| Kevin Huai      | Event class             | In progress  |                                                |
+| Byungkook Jung  | Organizer class         | In progress  |                                                |
+| Sania Mandary   | Organizer class         | In progress  |                                                |
+| Ananmaya Mongia | Attendee view profile    | In progress  |                                                |
 
 ## Oct 28 - Nov 1
 | Name           | Goals                  | Status       | Review                                 |
