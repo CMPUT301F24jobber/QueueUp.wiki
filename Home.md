@@ -11,8 +11,6 @@
 | Sania Mandary  | Sania Mandary| kawthur  |
 | Ananmaya Mongia| Ananmaya09   | ananmaya |
 
-## [Weekly Sprints](https://github.com/CMPUT301F24jobber/QueueUp/wiki/Weekly-Sprints)
-
 ## Project Milestones
 Project Part 2 Deliverables
 - [User Stories](https://github.com/orgs/CMPUT301F24jobber/projects/3)
