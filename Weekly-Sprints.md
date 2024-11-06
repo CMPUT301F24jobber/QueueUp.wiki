@@ -96,6 +96,7 @@
 | Ananmaya Mongia|  |  |  
 
 ## Dec 2 - 6
+**Testing & Debugging**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
 | Richard Wu     |  |  |
