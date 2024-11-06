@@ -41,7 +41,7 @@
 | Kevin Huai     | Event class | In progress |
 | Byungkook Jung | Organizer class | In progress |
 | Sania Mandary  | Organizer class | In progress |
-| Ananmaya Mongia| Attendee view profile | In progress | Busy (had midterms)
+| Ananmaya Mongia| Attendee view profile | In progress | 
 
 ## Oct 28 - Nov 1
 | Name           | Goals        | Status   | Review |
