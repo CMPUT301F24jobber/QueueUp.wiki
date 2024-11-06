@@ -64,3 +64,43 @@
 | Byungkook Jung |  |  |        
 | Sania Mandary  |  |  |        
 | Ananmaya Mongia|  |  |     
+
+## Nov 11 - 15
+| Name           | Goals        | Status   | Review |
+|----------------|--------------|----------|--------|
+| Richard Wu     |  |  |
+| Azim Mukith    |  |  |      
+| Kevin Huai     |  |  |        
+| Byungkook Jung |  |  |        
+| Sania Mandary  |  |  |        
+| Ananmaya Mongia|  |  |  
+
+## Nov 18 - 22
+| Name           | Goals        | Status   | Review |
+|----------------|--------------|----------|--------|
+| Richard Wu     |  |  |
+| Azim Mukith    |  |  |      
+| Kevin Huai     |  |  |        
+| Byungkook Jung |  |  |        
+| Sania Mandary  |  |  |        
+| Ananmaya Mongia|  |  |  
+
+## Nov 25 - 29
+| Name           | Goals        | Status   | Review |
+|----------------|--------------|----------|--------|
+| Richard Wu     |  |  |
+| Azim Mukith    |  |  |      
+| Kevin Huai     |  |  |        
+| Byungkook Jung |  |  |        
+| Sania Mandary  |  |  |        
+| Ananmaya Mongia|  |  |  
+
+## Dec 2 - 6
+| Name           | Goals        | Status   | Review |
+|----------------|--------------|----------|--------|
+| Richard Wu     |  |  |
+| Azim Mukith    |  |  |      
+| Kevin Huai     |  |  |        
+| Byungkook Jung |  |  |        
+| Sania Mandary  |  |  |        
+| Ananmaya Mongia|  |  |  
