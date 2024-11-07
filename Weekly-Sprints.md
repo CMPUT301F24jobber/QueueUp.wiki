@@ -67,14 +67,19 @@
 | Ananmaya Mongia|  | In progress |     
 
 ## Nov 11 - 15
+**Reading Week**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |  |  |
-| Azim Mukith    |  |  |      
-| Kevin Huai     |  |  |        
-| Byungkook Jung |  |  |        
-| Sania Mandary  |  |  |        
-| Ananmaya Mongia|  |  |  
+| Richard Wu     | Firebase Cloud Messaging (Notifications and Announcements - FCM) |  |
+|| User must be able to see event description (Use view profile code - ProfileFragment) |
+| Azim Mukith    | Attendee join event (from Kevin) |  |    
+|| Admin remove events (same code for remove user) |
+| Kevin Huai     | Make event joinable |  |
+|| Front end QR Code |
+| Byungkook Jung | Upload event image (use code for profile pic) |  |
+|| Editing event |   
+| Sania Mandary  | Same tasks as Byungkook |  |
+| Ananmaya Mongia| Same tasks as Azim |  |  
 
 ## Nov 18 - 22
 | Name           | Goals        | Status   | Review |
