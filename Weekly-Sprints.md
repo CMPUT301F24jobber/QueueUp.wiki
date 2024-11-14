@@ -59,12 +59,12 @@
 **Goals for everyone: UML, Test Cases, JavaDocs, and Comments**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |  | In progress |
-| Azim Mukith    |  | In progress |      
-| Kevin Huai     |  | In progress |        
-| Byungkook Jung |  | In progress |        
-| Sania Mandary  |  | In progress |        
-| Ananmaya Mongia|  | In progress |     
+| Richard Wu     | ^ | In progress |
+| Azim Mukith    | ^ | In progress |      
+| Kevin Huai     | ^ | In progress |        
+| Byungkook Jung | ^ | In progress |        
+| Sania Mandary  | ^ | In progress |        
+| Ananmaya Mongia| ^ | In progress |     
 
 ## Nov 11 - 15
 **Reading Week**
