@@ -70,26 +70,26 @@
 **Reading Week**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Firebase Cloud Messaging (Notifications and Announcements - FCM) |  |
-|| User must be able to see event description (Use view profile code - ProfileFragment) |
-| Azim Mukith    | Attendee join event (from Kevin) |  |    
-|| Admin remove events (same code for remove user) |
-| Kevin Huai     | Make event joinable |  |
-|| Front end QR Code |
-| Byungkook Jung | Upload event image (use code for profile pic) |  |
-|| Editing event |   
-| Sania Mandary  | Same tasks as Byungkook |  |
-| Ananmaya Mongia| Same tasks as Azim |  |  
+| Richard Wu     | Firebase Cloud Messaging (Notifications and Announcements - FCM) | Completed |
+|| User must be able to see event description (Use view profile code - ProfileFragment) | Completed |
+| Azim Mukith    | Attendee join event (from Kevin) | Completed |    
+|| Admin remove events (same code for remove user) | Completed |
+| Kevin Huai     | Make event joinable | Completed |
+|| Front end QR Code | Completed |
+| Byungkook Jung | Upload event image (use code for profile pic) | Completed |
+|| Editing event | Completed |
+| Sania Mandary  | Same tasks as Byungkook | Completed |
+| Ananmaya Mongia| Same tasks as Azim | Completed |  
 
 ## Nov 18 - 22
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |  |  |
-| Azim Mukith    |  |  |      
-| Kevin Huai     |  |  |        
-| Byungkook Jung |  |  |        
-| Sania Mandary  |  |  |        
-| Ananmaya Mongia|  |  |  
+| Richard Wu     | Lottery system | In progress |
+| Azim Mukith    | QR Code Redirect | In progress |      
+| Kevin Huai     | Firebase cloud messaging (notifications) | In progress |        
+| Byungkook Jung | Notifications UI | In progress |        
+| Sania Mandary  | Facilities (discord - scrum channel) | In progress |        
+| Ananmaya Mongia| Admin delete QR code | In progress |  
 
 ## Nov 25 - 29
 | Name           | Goals        | Status   | Review |
