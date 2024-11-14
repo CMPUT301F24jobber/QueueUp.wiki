@@ -88,7 +88,7 @@
 | Azim Mukith    | QR Code Redirect | In progress |      
 | Kevin Huai     | Firebase cloud messaging (notifications) | In progress |        
 | Byungkook Jung | Notifications UI | In progress |        
-| Sania Mandary  | Facilities (discord - scrum channel) | In progress |        
+| Sania Mandary  | Facilities | In progress | Read task in discord - scrum channel
 | Ananmaya Mongia| Admin delete QR code | In progress |  
 
 ## Nov 25 - 29
