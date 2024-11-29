@@ -96,7 +96,7 @@
 |----------------|--------------|----------|--------|
 | Richard Wu     |  |  |
 | Azim Mukith    |  |  |      
-| Kevin Huai     |  |  |        
+| Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly done |        
 | Byungkook Jung |  |  |        
 | Sania Mandary  |  |  |        
 | Ananmaya Mongia|  |  |  
