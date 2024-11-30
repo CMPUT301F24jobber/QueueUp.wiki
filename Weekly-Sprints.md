@@ -94,7 +94,7 @@
 ## Nov 25 - 29
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |  |  |
+| Richard Wu     |Geolocation   | Done     |
 | Azim Mukith    |  |  |      
 | Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly done |        
 | Byungkook Jung |  |  |        
