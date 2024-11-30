@@ -91,23 +91,13 @@
 | Sania Mandary  | Facilities | In progress | Read task in discord - scrum channel
 | Ananmaya Mongia| Admin delete QR code | In progress |  
 
-## Nov 25 - 29
+## Nov 25 - Dec 2
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
 | Richard Wu     |Geolocation   | Done     |
-| Azim Mukith    |  |  |      
+| Azim Mukith    |  Facility    | In Progress |      
 | Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly done |        
-| Byungkook Jung |  |  |        
-| Sania Mandary  |  |  |        
-| Ananmaya Mongia|  |  |  
+| Byungkook Jung | Facility     | Progress  |        
+| Sania Mandary  | UI TESTING   | Progress  |        
+| Ananmaya Mongia| Ui and UML   | Progress  |          |  
 
-## Dec 2 - 6
-**Testing & Debugging**
-| Name           | Goals        | Status   | Review |
-|----------------|--------------|----------|--------|
-| Richard Wu     |  |  |
-| Azim Mukith    |  |  |      
-| Kevin Huai     |  |  |        
-| Byungkook Jung |  |  |        
-| Sania Mandary  |  |  |        
-| Ananmaya Mongia|  |  |  
