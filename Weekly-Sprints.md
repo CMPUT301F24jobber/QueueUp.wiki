@@ -94,10 +94,10 @@
 ## Nov 25 - Dec 2
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |Geolocation   | Done     |
+| Richard Wu     |Geolocation   | Completed     |
 | Azim Mukith    |  Facility    | In Progress |      
-| Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly done |        
-| Byungkook Jung | Facility     | Progress  |        
-| Sania Mandary  | UI TESTING   | Progress  |        
-| Ananmaya Mongia| Ui and UML   | Progress  |          |  
+| Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly completed |        
+| Byungkook Jung | Facility     | In Progress  |        
+| Sania Mandary  | UI TESTING   | In Progress  |        
+| Ananmaya Mongia| Ui and UML   | In Progress  |          |  
 
