@@ -75,7 +75,7 @@
 | Azim Mukith    | Attendee join event (from Kevin) | Completed | Attendees can now join events with no issues |    
 || Admin remove events (same code for remove user) | Completed | Admins can remove events with no issues |
 | Kevin Huai     | Make event joinable | Completed | Event is joinable now by the users
-|| Front end QR Code | Completed | Front End QR code completed now need to work on redirecting
+|| Front end QR Code | Completed | Front End QR code completed now |
 | Byungkook Jung | Upload event image (use code for profile pic) | Completed | Fixed some minor bugs organizer can upload event image with no issue |
 || Editing event | Completed | Fixed some minor bugs organizer can now edit events |
 | Sania Mandary  | Same tasks as Byungkook | Completed | Fixed minor bugs for uploading image and editing events |
@@ -85,19 +85,19 @@
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
 | Richard Wu     | Lottery system | In progress | Initial setup completed. Currently integrating it with the event module
-| Azim Mukith    | QR Code Redirect | In progress |      
+| Azim Mukith    | QR Code Redirect | In progress | QR code generation is done, working on redirects |
 | Kevin Huai     | Firebase cloud messaging (notifications) | In progress |        
 | Byungkook Jung | Notifications UI | In progress | Initial UI design completed       
 | Sania Mandary  | Facilities UI | In progress | Read task in discord - scrum channel
-| Ananmaya Mongia| Admin delete QR code | In progress |  
+| Ananmaya Mongia| Admin delete QR code | In progress | Working on integrating UI and the function so the Admin is able to delete the QR code |
 
 ## Nov 25 - Dec 2
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     |Geolocation   | Completed     |
-| Azim Mukith    |  Facility    | In Progress |      
+| Richard Wu     |Geolocation   | Completed     | Geolocation has been integrated successfully |
+| Azim Mukith    |  Facility    | In Progress | Creating Facility, Displaying is completed fixing some minor bugs |    
 | Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | Need to fix some attendee event joining issues, but mostly completed |        
-| Byungkook Jung | Facility     | In Progress  |        
-| Sania Mandary  | UI TESTING   | In Progress  |        
-| Ananmaya Mongia| Ui and UML   | In Progress  |          |  
+| Byungkook Jung | Facility     | In Progress  | Creating Facility, Editing Facility is done and works, fixing some minor bugs for facility |       
+| Sania Mandary  | UI TESTING   | In Progress  | Working on UI testing |
+| Ananmaya Mongia| UI Testing and UML   | In Progress  | Completed most of the UMl and working for UI testing right now |  
 
