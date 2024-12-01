@@ -70,25 +70,25 @@
 **Reading Week**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Firebase Cloud Messaging (Notifications and Announcements - FCM) | Completed |
-|| User must be able to see event description (Use view profile code - ProfileFragment) | Completed |
-| Azim Mukith    | Attendee join event (from Kevin) | Completed |    
-|| Admin remove events (same code for remove user) | Completed |
-| Kevin Huai     | Make event joinable | Completed |
-|| Front end QR Code | Completed |
-| Byungkook Jung | Upload event image (use code for profile pic) | Completed |
-|| Editing event | Completed |
-| Sania Mandary  | Same tasks as Byungkook | Completed |
-| Ananmaya Mongia| Same tasks as Azim | Completed |  
+| Richard Wu     | Firebase Cloud Messaging (Notifications and Announcements - FCM) | Completed | Firebase cloud messaging works with no issues |
+|| User must be able to see event description (Use view profile code - ProfileFragment) | Completed | Event descriptions are now viewable by users |
+| Azim Mukith    | Attendee join event (from Kevin) | Completed | Attendees can now join events with no issues |    
+|| Admin remove events (same code for remove user) | Completed | Admins can remove events with no issues |
+| Kevin Huai     | Make event joinable | Completed | Event is joinable now by the users
+|| Front end QR Code | Completed | Front End QR code completed now need to work on redirecting
+| Byungkook Jung | Upload event image (use code for profile pic) | Completed | Fixed some minor bugs organizer can upload event image with no issue |
+|| Editing event | Completed | Fixed some minor bugs organizer can now edit events |
+| Sania Mandary  | Same tasks as Byungkook | Completed | Fixed minor bugs for uploading image and editing events |
+| Ananmaya Mongia| Same tasks as Azim | Completed | Joining event and removing events works with no issues |
 
 ## Nov 18 - 22
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Lottery system | In progress |
+| Richard Wu     | Lottery system | In progress | Initial setup completed. Currently integrating it with the event module
 | Azim Mukith    | QR Code Redirect | In progress |      
 | Kevin Huai     | Firebase cloud messaging (notifications) | In progress |        
-| Byungkook Jung | Notifications UI | In progress |        
-| Sania Mandary  | Facilities | In progress | Read task in discord - scrum channel
+| Byungkook Jung | Notifications UI | In progress | Initial UI design completed       
+| Sania Mandary  | Facilities UI | In progress | Read task in discord - scrum channel
 | Ananmaya Mongia| Admin delete QR code | In progress |  
 
 ## Nov 25 - Dec 2
