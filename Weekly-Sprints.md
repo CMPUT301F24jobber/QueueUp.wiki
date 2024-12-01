@@ -86,7 +86,7 @@
 |----------------|--------------|----------|--------|
 | Richard Wu     | Lottery system | In progress | Initial setup completed. Currently integrating it with the event module
 | Azim Mukith    | QR Code Redirect | In progress | QR code generation is done, working on redirects |
-| Kevin Huai     | Firebase cloud messaging (notifications) | In progress | Initial Firebase cloud messaging works withhttps://github.com/CMPUT301F24jobber/QueueUp/wiki/_new no issues, working on it more to make it completely work with no issues       
+| Kevin Huai     | Firebase cloud messaging (notifications) | In progress | Initial Firebase cloud messaging works, working on it more to make it completely work with no issues       
 | Byungkook Jung | Notifications UI | In progress | Initial UI design completed       
 | Sania Mandary  | Facilities UI | In progress | Read task in discord - scrum channel
 | Ananmaya Mongia| Admin delete QR code | In progress | Working on integrating UI and the function so the Admin is able to delete the QR code |
