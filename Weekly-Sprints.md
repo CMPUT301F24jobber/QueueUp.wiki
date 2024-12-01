@@ -99,5 +99,5 @@
 | Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions. | In Progress | Need to fix some attendee event joining issues, but mostly completed |    
 | Byungkook Jung | Facility     | In Progress  | Creating Facility, Editing Facility is done and works, fixing some minor bugs for facility |       
 | Sania Mandary  | UI TESTING   | In Progress  | Working on UI testing |
-| Ananmaya Mongia| UI Testing and UML   | In Progress  | Completed most of the UMl and working for UI testing right now |  
+| Ananmaya Mongia| UI Testing and UML   | In Progress  | Completed most of the UMl and working for UI testing now |  
 
