@@ -13,23 +13,23 @@
 ## Oct 7 - 11
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Figma storyboard | In progress | initial design is done, need to work on details and connections between screens
-| Azim Mukith    | CRC Cards | In progress | started working, 
-| Kevin Huai     | Figma storyboard | In progress | in progress
-| Byungkook Jung | Backlog | In progress |
-| Sania Mandary  | Backlog | In progress |
-| Ananmaya Mongia| CRC Cards | In progress |
+| Richard Wu     | Figma storyboard | In progress | initial design is done, need to work on details and connections between screens |
+| Azim Mukith    | CRC Cards | In progress | started working, focusing on identifying key relationships |
+| Kevin Huai     | Figma storyboard | In progress | in progress, need to work on details |
+| Byungkook Jung | Backlog | In progress | in progress, finishing first half of the user stories requirement and stuff |
+| Sania Mandary  | Backlog | In progress | in progress, finishing last half of the user stories requirement and details |
+| Ananmaya Mongia| CRC Cards | In progress | Focusing on covering all necessary components and responsibilities also their interactions |
 
 ## Oct 14 - 18
 **Project Part 2 - Completed**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
 | Richard Wu     | Figma storyboard | Completed | Layout is functional and clear |
-| Azim Mukith    | CRC Cards | Completed | 
-| Kevin Huai     | Figma storyboard | Completed |
-| Byungkook Jung | Backlog | Completed |
-| Sania Mandary  | Backlog | Completed |
-| Ananmaya Mongia| CRC Cards | Completed |
+| Azim Mukith    | CRC Cards | Completed | Clear identification of responsibilities |
+| Kevin Huai     | Figma storyboard | Completed | Design is well structured |
+| Byungkook Jung | Backlog | Completed | Smooth progress me and sania checked all the backlog together to confirm |
+| Sania Mandary  | Backlog | Completed | Me and Byungkook went over the backlog again together |
+| Ananmaya Mongia| CRC Cards | Completed | Well documented for all the requirements |
 
 ## Oct 21 - 25
 **Project Part 3 - Start**
@@ -37,11 +37,11 @@
 |-----------------|-------------------------|--------------|------------------------------------------------|
 | Richard Wu      | Main Activity           | Completed    | Everyone must comment out the role depending on what they are working on (in main) |
 |                 | Back end sign up        | Completed    | User autosigns in via Device ID               |
-| Azim Mukith     | Attendee view profile   | In progress  |                                                |
-| Kevin Huai      | Event class             | In progress  |                                                |
-| Byungkook Jung  | Organizer class         | In progress  |                                                |
-| Sania Mandary   | Organizer class         | In progress  |                                                |
-| Ananmaya Mongia | Attendee view profile   | In progress  |                                                |
+| Azim Mukith     | Attendee view profile   | In progress  | Ensuring UI accurately align with the expectations |
+| Kevin Huai      | Event class             | In progress  | Event class in progress, trying to make everything work for the event requirements and display the event when organizer creates an event ||
+| Byungkook Jung  | Organizer class         | In progress  | Going over all the requirements, UI and all the implementations we need with the UI for organizer |
+| Sania Mandary   | Organizer class         | In progress  | Also going over all the requirements and trying to implement the function creating event |
+| Ananmaya Mongia | Attendee view profile   | In progress  | Getting the navigations, and all the requirements needed for viewing profile. Initial implementation for editing profile is done |
 
 ## Oct 28 - Nov 1
 | Name           | Goals                  | Status       | Review                                 |
@@ -59,12 +59,12 @@
 **Goals for everyone: UML, Test Cases, JavaDocs, and Comments**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | ^ | In progress |
-| Azim Mukith    | ^ | In progress |      
-| Kevin Huai     | ^ | In progress |        
-| Byungkook Jung | ^ | In progress |        
-| Sania Mandary  | ^ | In progress |        
-| Ananmaya Mongia| ^ | In progress |     
+| Richard Wu     | ^ | In progress | All the goals for everyone is in progress, UML diagram should reflect accurate class relationships |
+| Azim Mukith    | ^ | In progress | Ensuring test cases cover all the requirements |     
+| Kevin Huai     | ^ | In progress | Ensuring all the javadocs are not missing anything |       
+| Byungkook Jung | ^ | In progress | Focusing on more clear explanations |       
+| Sania Mandary  | ^ | In progress | Ensuring test cases and comments are consistent |       
+| Ananmaya Mongia| ^ | In progress | Working on UML talking to teammates for best uml we could get |     
 
 ## Nov 11 - 15
 **Reading Week**
