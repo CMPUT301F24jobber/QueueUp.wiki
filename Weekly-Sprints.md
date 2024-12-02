@@ -13,9 +13,9 @@
 ## Oct 7 - 11
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Figma storyboard | In progress |
-| Azim Mukith    | CRC Cards | In progress |
-| Kevin Huai     | Figma storyboard | In progress |
+| Richard Wu     | Figma storyboard | In progress | initial design is done, need to work on details and connections between screens
+| Azim Mukith    | CRC Cards | In progress | started working, 
+| Kevin Huai     | Figma storyboard | In progress | in progress
 | Byungkook Jung | Backlog | In progress |
 | Sania Mandary  | Backlog | In progress |
 | Ananmaya Mongia| CRC Cards | In progress |
@@ -24,8 +24,8 @@
 **Project Part 2 - Completed**
 | Name           | Goals        | Status   | Review |
 |----------------|--------------|----------|--------|
-| Richard Wu     | Figma storyboard | Completed |
-| Azim Mukith    | CRC Cards | Completed |
+| Richard Wu     | Figma storyboard | Completed | Layout is functional and clear |
+| Azim Mukith    | CRC Cards | Completed | 
 | Kevin Huai     | Figma storyboard | Completed |
 | Byungkook Jung | Backlog | Completed |
 | Sania Mandary  | Backlog | Completed |
@@ -96,7 +96,7 @@
 |----------------|--------------|----------|--------|
 | Richard Wu     | Geolocation   | Completed     | Geolocation has been integrated successfully |
 | Azim Mukith    |  Facility    | In Progress | Creating Facility, Displaying is completed fixing some minor bugs |    
-| Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions.  | Completed |  |    
+| Kevin Huai     |  Get event lottery fully working. Notifications made and working on event lottery actions.  | Completed | Event lottery is fully working and for every event lottery actions we get correct notifications |    
 | Byungkook Jung | Facility     | In Progress  | Creating Facility, Editing Facility is done and works, fixing some minor bugs for facility |       
 | Sania Mandary  | UI TESTING   | In Progress  | Working on UI testing |
 | Ananmaya Mongia| UI Testing and UML   | In Progress  | Completed most of the UMl and working for UI testing now |  
